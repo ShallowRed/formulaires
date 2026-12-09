@@ -1,4 +1,4 @@
-import{C as l}from"./CodeBlock-CDTiUsRW.js";import{d as n,c as u,a as e,b as s,e as o,F as d,o as m}from"./index-UloXXHbr.js";const a="0.1.0",f=`<script setup lang="ts">
+import{C as l}from"./CodeBlock-EhXYns1g.js";import{d as n,c as u,a as e,b as s,e as o,F as d,o as m}from"./index-_WYSgXC9.js";const a="0.1.1",f=`<script setup lang="ts">
 import { JsonForms } from '@jsonforms/vue'
 import { createAjv2020, dsfrI18n, dsfrRenderers } from '@shallowred/formulaires-vue-dsfr'
 import '@shallowred/formulaires-vue-dsfr/styles'
